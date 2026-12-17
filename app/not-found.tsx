@@ -4,6 +4,8 @@ import Link from "next/link";
 export default function NotFound() {
   return (
     <main
+      role="main"
+      aria-labelledby="not-found-title"
       style={{
         minHeight: "100vh",
         display: "flex",
@@ -17,7 +19,10 @@ export default function NotFound() {
     >
       <div style={{ fontSize: "90px" }}>🍽️</div>
 
-      <h1 style={{ fontSize: "48px", marginBottom: "16px" }}>
+     <h1
+       id="not-found-title"
+       style={{ fontSize: "48px", marginBottom: "16px" }}
+     >
         404 - Recipe Not Found
       </h1>
 

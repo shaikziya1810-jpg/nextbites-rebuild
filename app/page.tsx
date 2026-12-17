@@ -1,34 +1,8 @@
 
 import Link from "next/link";
 import styles from "./page.module.css";
-import { Recipe } from "./data/recipe";
+import { recipes } from "./data/recipe";
 
-const recipes = [
-  {
-    id: 1,
-    title: "Margherita Pizza",
-    category: "Italian",
-    time: "25 min",
-    emoji: "🍕",
-    description: "Classic pizza with tomato, mozzarella and fresh basil.",
-  },
-  {
-    id: 2,
-    title: "Chicken Biryani",
-    category: "Indian",
-    time: "45 min",
-    emoji: "🍛",
-    description: "Aromatic basmati rice cooked with flavourful spices.",
-  },
-  {
-    id: 3,
-    title: "Fluffy Pancakes",
-    category: "Breakfast",
-    time: "20 min",
-    emoji: "🥞",
-    description: "Soft and fluffy pancakes for a perfect morning.",
-  },
-];
 
 export default function Home() {
   return (

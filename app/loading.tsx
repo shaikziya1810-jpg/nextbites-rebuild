@@ -2,6 +2,8 @@
 export default function Loading() {
   return (
     <main
+      role="status"
+      aria-live="polite"
       style={{
         minHeight: "70vh",
         display: "flex",
