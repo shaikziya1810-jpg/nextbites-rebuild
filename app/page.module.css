@@ -1,0 +1,313 @@
+
+.page {
+  min-height: 100vh;
+}
+
+/* Header */
+
+.header {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+}
+
+.nav a {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: var(--primary);
+}
+
+.headerButton,
+.primaryButton {
+  background: var(--primary);
+  color: white;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.headerButton:hover,
+.primaryButton:hover {
+  background: #c95724;
+  transform: translateY(-2px);
+}
+
+/* Hero */
+
+.hero {
+  max-width: 1200px;
+  margin: 45px auto 90px;
+  padding: 55px 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin-bottom: 24px;
+}
+
+.hero h1 span {
+  color: var(--primary);
+}
+
+.heroText {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 470px;
+  margin-bottom: 32px;
+}
+
+.heroArt {
+  min-height: 370px;
+  background: #f6dfc9;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.heroArt > span {
+  font-size: 150px;
+}
+
+.artLabel {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.artLabel small {
+  color: var(--muted);
+}
+
+/* Recipes */
+
+.recipes {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 30px 100px;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.sectionHeading h2,
+.about h2 {
+  font-size: 38px;
+  letter-spacing: -1.5px;
+}
+
+.sectionHeading > p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.recipeGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #f0e8e1;
+  transition: 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(50, 35, 20, 0.08);
+}
+
+.cardArt {
+  height: 210px;
+  background: #f9e8d8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardArt span {
+  font-size: 85px;
+}
+
+.cardContent {
+  padding: 22px;
+}
+
+.cardMeta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.cardContent h3 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.cardContent p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 48px;
+}
+
+.recipeLink {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* About */
+
+.about {
+  background: #f6dfc9;
+  text-align: center;
+  padding: 80px 25px;
+}
+
+.about h2 {
+  max-width: 600px;
+  margin: auto auto 18px;
+}
+
+.about > p:last-child {
+  color: #6e6258;
+  line-height: 1.8;
+  max-width: 500px;
+  margin: auto;
+}
+
+/* Footer */
+
+.footer {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    margin-top: 15px;
+    gap: 35px;
+  }
+
+  .heroArt {
+    min-height: 280px;
+  }
+
+  .recipeGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .sectionHeading {
+    align-items: start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .headerButton {
+    padding: 10px 13px;
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .recipeGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionHeading h2,
+  .about h2 {
+    font-size: 30px;
+  }
+}
