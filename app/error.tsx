@@ -38,7 +38,9 @@ export default function Error({
       </p>
 
       <button
-        onClick={() => reset()}
+        type="button"
+        onClick={reset}
+        aria-label="Try loading the page again"
         style={{
           background: "#e76f35",
           color: "white",

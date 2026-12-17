@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { recipes } from "../../data/recipe";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return recipes.map((recipe) => ({
     id: recipe.id,
